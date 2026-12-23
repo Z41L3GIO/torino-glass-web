@@ -1,0 +1,15 @@
+{
+  "name": "torino-glass",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node -c server.js",
+    "lint": "node -c server.js && node -c assets/js/config.js && node -c assets/js/catalog-data.js && node -c assets/js/app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
